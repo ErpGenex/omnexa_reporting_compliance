@@ -1,0 +1,41 @@
+{
+ "allow_roles": [
+  {
+   "role": "Desk User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "creation": "2026-12-05 23:16:25.241113",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://frappe.io/framework",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-06 15:30:23.973103",
+ "modified_by": "Administrator",
+ "module": "Reporting Compliance",
+ "name": "ERPGENEX \u2014 Reporting Compliance",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "ERPGENEX-WS-reporting_compliance-01-compliance_control"
+  },
+  {
+   "step": "ERPGENEX-WS-reporting_compliance-02-compliance_control_test"
+  },
+  {
+   "step": "ERPGENEX-WS-reporting_compliance-03-compliance_evidence"
+  },
+  {
+   "step": "ERPGENEX-WS-reporting_compliance-04-compliance_exception"
+  },
+  {
+   "step": "ERPGENEX-WS-reporting_compliance-home"
+  }
+ ],
+ "subtitle": "Guided setup for this workspace.",
+ "success_message": "You are ready to work in Reporting Compliance.",
+ "title": "Reporting Compliance"
+}
