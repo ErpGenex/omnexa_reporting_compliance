@@ -1,10 +1,11 @@
-Access denied. You do not have access to Reporting Compliance.,الوصول مرفوض . أنت يفعل لا لديه وصول إلى تقارير امتثال.
+Access denied. You do not have access to Reporting Compliance.,الوصول denied. أنت يفعل ليس لديه وصول إلى إبلاغ امتثال.
 Accounting,المحاسبة
 Accounts Payable,الذمم الدائنة
 Accounts Receivable,الذمم المدينة
 Action Plan,إجراء الخطة
 Actions,إجراءات
 Active,نشط
+Activity,النشاط
 Administrator,المسؤول
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
@@ -75,6 +76,10 @@ Core ERP,ERP الأساسي
 Cost Center,مركز التكلفة
 Country,الدولة
 Create,إنشاء
+Create or review your first **Compliance Control Test** record from this workspace.,أنشئ أو راجع أول سجل **امتثال التحكم فحص** من مساحة العمل هذه.
+Create or review your first **Compliance Control** record from this workspace.,أنشئ أو راجع أول سجل **امتثال التحكم** من مساحة العمل هذه.
+Create or review your first **Compliance Evidence** record from this workspace.,أنشئ أو راجع أول سجل **امتثال دليل** من مساحة العمل هذه.
+Create or review your first **Compliance Exception** record from this workspace.,أنشئ أو راجع أول سجل **امتثال استثناء** من مساحة العمل هذه.
 Credit Engine,محرك الائتمان
 Credit Risk,مخاطر الائتمان
 Critical,حرج
@@ -109,8 +114,8 @@ ERPGENEX — Dashboard,ERPGENEX — لوحة المعلومات
 Escalation Rule,قاعدة تصعيد الإيجار
 Event,حدث
 Evidence,دليل
-Evidence Aging,Evidence Aging
-Example: omnexa_trading,Example: omnexa_trading
+Evidence Aging,دليل أعمار الذمم
+Example: omnexa_trading,مثال : omnexa التجارة
 Exception,استثناء
 Executive Dashboard,لوحة المدير التنفيذية
 Explore this workspace,استكشف مساحة العمل
@@ -130,6 +135,10 @@ Fixed Assets,الأصول الثابتة
 Form,نموذج
 Further,المزيد
 General Ledger,دفتر الأستاذ العام
+Get started with Compliance Control,ابدأ بـ امتثال التحكم
+Get started with Compliance Control Test,ابدأ بـ امتثال التحكم فحص
+Get started with Compliance Evidence,ابدأ بـ امتثال دليل
+Get started with Compliance Exception,ابدأ بـ امتثال استثناء
 GL Account,حساب GL
 Global Defaults,الإعدادات العامة
 Governance,الحوكمة
@@ -196,7 +205,7 @@ Omnexa Stock Settings,إعدادات مخزون Omnexa
 Open,مفتوح
 Open Remediations,Open Remediations
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
-Opened On,Opened On
+Opened On,مفتوح في
 Operating Scenarios,سيناريوهات التشغيل
 Operational Risk,المخاطر التشغيلية
 Other,أخرى
@@ -205,6 +214,7 @@ Overview,نظرة عامة
 Owner,المالك
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Owning business activity (org scope).,Owning أعمال نشاط (منظمة نطاق).
 Pass,Pass
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
@@ -249,7 +259,7 @@ RE Unit Inventory,مخزون وحدات التطوير
 RE unit inventory (sales),مخزون وحدات البيع
 RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
 Real Estate,العقارات
-Reference DocType (optional),Reference Doc Type (optional)
+Reference DocType (optional),المرجع Doc النوع (اختياري)
 Reference Name (optional),المرجع الاسم (اختياري)
 Refresh,تحديث
 REJECTED,مرفوض
@@ -262,6 +272,7 @@ Rent Roll,سجل الإيجارات
 Rental Contract,عقد إيجار
 Rental contract register,سجل عقود الإيجار
 Report,تقرير
+Reporting Compliance,امتثال التقارير
 Reporting Compliance Document Summary,ملخص تقارير امتثال مستند
 Reservation register,سجل الحجوزات
 Reservations & unit holds,الحجوزات وحجز الوحدات
@@ -271,6 +282,7 @@ Result,النتيجة
 Retired,متقاعد
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
+"Return here for shortcuts, charts, and lists for **Reporting Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **امتثال التقارير**.
 Risk Level,مخاطر مستوى
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع

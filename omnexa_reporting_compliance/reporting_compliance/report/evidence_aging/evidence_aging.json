@@ -7,6 +7,30 @@
  "doctype": "Report",
  "filters": [
   {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
    "fieldname": "older_than_days",
    "fieldtype": "Data",
    "label": "Older Than Days",
@@ -23,5 +47,7 @@
   {
    "role": "System Manager"
   }
- ]
+ ],
+ "modified": "2026-12-08 00:00:00.000000",
+ "modified_by": "Administrator"
 }
