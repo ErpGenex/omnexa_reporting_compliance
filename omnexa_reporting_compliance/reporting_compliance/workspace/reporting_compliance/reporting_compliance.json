@@ -1,0 +1,117 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 Reporting Compliance\", \"col\": 12}}, {\"id\": \"reporting-compliance-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reporting Compliance</b></span>\", \"col\": 12}}, {\"id\": \"reporting-compliance-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"reporting-compliance-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Control\", \"col\": 4}}, {\"id\": \"reporting-compliance-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Control Test\", \"col\": 4}}, {\"id\": \"reporting-compliance-op2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Evidence\", \"col\": 4}}, {\"id\": \"reporting-compliance-op3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Exception\", \"col\": 4}}, {\"id\": \"reporting-compliance-op4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Remediation\", \"col\": 4}}, {\"id\": \"reporting-compliance-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"reporting-compliance-rp0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Control Register\", \"col\": 4}}, {\"id\": \"reporting-compliance-rp1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Control Test Register\", \"col\": 4}}, {\"id\": \"reporting-compliance-rp2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Compliance Evidence Register\", \"col\": 4}}, {\"id\": \"reporting-compliance-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"reporting-compliance-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Compliance Control\", \"col\": 4}}, {\"id\": \"reporting-compliance-nc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Compliance Control Test\", \"col\": 4}}, {\"id\": \"reporting-compliance-nc2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Compliance Evidence\", \"col\": 4}}, {\"id\": \"reporting-compliance-nc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Compliance Exception\", \"col\": 4}}, {\"id\": \"reporting-compliance-nc4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Compliance Remediation\", \"col\": 4}}, {\"id\": \"reporting-compliance-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}]",
+ "creation": "2026-12-05 22:42:21.503446",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "es-line-reports",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Reporting Compliance",
+ "links": [],
+ "modified": "2026-12-14 08:12:51.495394",
+ "modified_by": "Administrator",
+ "module": "Reporting Compliance",
+ "name": "Reporting Compliance",
+ "number_cards": [
+  {
+   "label": "Compliance Control",
+   "number_card_name": "Compliance Control"
+  },
+  {
+   "label": "Compliance Control Test",
+   "number_card_name": "Compliance Control Test"
+  },
+  {
+   "label": "Compliance Evidence",
+   "number_card_name": "Compliance Evidence"
+  },
+  {
+   "label": "Compliance Exception",
+   "number_card_name": "Compliance Exception"
+  },
+  {
+   "label": "Compliance Remediation",
+   "number_card_name": "Compliance Remediation"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "Settings",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 52.0,
+ "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Compliance Control",
+   "link_to": "Compliance Control",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Compliance Control Test",
+   "link_to": "Compliance Control Test",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Compliance Evidence",
+   "link_to": "Compliance Evidence",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Compliance Exception",
+   "link_to": "Compliance Exception",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
+   "label": "Compliance Remediation",
+   "link_to": "Compliance Remediation",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Compliance Control Register",
+   "link_to": "Compliance Control Register",
+   "report_ref_doctype": "Compliance Control",
+   "type": "Report"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Compliance Control Test Register",
+   "link_to": "Compliance Control Test Register",
+   "report_ref_doctype": "Compliance Control Test",
+   "type": "Report"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "",
+   "icon": "es-line-reports",
+   "label": "Compliance Evidence Register",
+   "link_to": "Compliance Evidence Register",
+   "report_ref_doctype": "Compliance Evidence",
+   "type": "Report"
+  }
+ ],
+ "title": "Reporting Compliance"
+}
